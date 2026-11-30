@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-11-30",
-    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡18（NEW 16 / UPDATE 2）｜11月30日滚动新增累计自动NEW 9 / UPDATE 2｜本轮NEW 2 / UPDATE 0（00:52）｜12月1日新周期55/155格、11/31省，100格待续扫｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
+    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡18（NEW 16 / UPDATE 2）｜11月30日滚动新增累计自动NEW 9 / UPDATE 2｜本轮NEW 0 / UPDATE 0（01:40）｜12月1日新周期85/155格、17/31省，70格待续扫｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
     "count": 18,
     "total": 18,
     "hot_count": 0,
@@ -10,13 +10,13 @@
     "file": "archive/2026-11-30.html",
     "coverage": "partial",
     "seal_missing": true,
-    "flu_grid_checked": 55,
+    "flu_grid_checked": 85,
     "flu_original_source_status": "partial",
     "rolling_new_count": 9,
     "rolling_update_count": 2,
-    "flu_provinces_checked": 11,
+    "flu_provinces_checked": 17,
     "flu_grid_total": 155,
-    "flu_grid_remaining": 100
+    "flu_grid_remaining": 70
   },
   {
     "date": "2026-11-29",
