@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-11-30",
-    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡20（NEW 18 / UPDATE 2）｜11月30日滚动新增累计自动NEW 11 / UPDATE 2｜本轮NEW 0 / UPDATE 0（03:48）｜12月1日新周期155/155格有状态、31/31省，原站核验仍部分覆盖｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
+    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡20（NEW 18 / UPDATE 2）｜11月30日滚动新增累计自动NEW 11 / UPDATE 2｜本轮NEW 0 / UPDATE 0（04:58）｜12月1日新周期155/155格有状态、31/31省，原站核验仍部分覆盖｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
     "count": 20,
     "total": 20,
     "hot_count": 0,
@@ -17,7 +17,7 @@
     "flu_provinces_checked": 31,
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
-    "last_scan_time": "2026-12-01 03:48",
+    "last_scan_time": "2026-12-01 04:58",
     "round_new_count": 0,
     "round_update_count": 0
   },
