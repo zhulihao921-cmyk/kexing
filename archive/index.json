@@ -1,11 +1,11 @@
 [
   {
     "date": "2026-11-30",
-    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡21（NEW 19 / UPDATE 2）｜11月30日滚动新增累计自动NEW 12 / UPDATE 2｜本轮NEW 0 / UPDATE 0（06:47）｜12月1日新周期155/155格有状态、31/31省，原站核验仍部分覆盖｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
-    "count": 21,
-    "total": 21,
+    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡22（NEW 20 / UPDATE 2）｜11月30日滚动新增累计自动NEW 12 / UPDATE 2｜本轮NEW 1 / UPDATE 0（07:47）｜12月1日新周期155/155格有状态、31/31省，原站核验仍部分覆盖｜热榜1/10可审计、9/10访问失败｜Pages在线待核验",
+    "count": 22,
+    "total": 22,
     "hot_count": 0,
-    "new_count": 19,
+    "new_count": 20,
     "update_count": 2,
     "file": "archive/2026-11-30.html",
     "coverage": "partial",
@@ -17,8 +17,8 @@
     "flu_provinces_checked": 31,
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
-    "last_scan_time": "2026-12-01 06:47",
-    "round_new_count": 0,
+    "last_scan_time": "2026-12-01 07:47",
+    "round_new_count": 1,
     "round_update_count": 0
   },
   {
@@ -58,11 +58,11 @@
   },
   {
     "date": "2026-11-25",
-    "label": "周三日报｜有效情报9条（NEW 9 / UPDATE 0）＋热榜0条＝9条｜新增丽珠三价重组流感临床获批、雷海潮重要文章；智飞回购为OLD-CONTEXT｜部分覆盖",
-    "count": 9,
-    "total": 9,
+    "label": "周三日报｜有效情报10条（NEW 10 / UPDATE 0）＋热榜0条＝10条｜新增丽珠三价重组流感临床获批、雷海潮重要文章；智飞回购为OLD-CONTEXT；漏报补录台湾公费流感药物适用条件调整｜部分覆盖",
+    "count": 10,
+    "total": 10,
     "hot_count": 0,
-    "new_count": 9,
+    "new_count": 10,
     "update_count": 0,
     "file": "archive/2026-11-25.html",
     "coverage": "partial"
