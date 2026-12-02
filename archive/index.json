@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-03",
-    "label": "周四07:00封版前滚动监测｜截至01:26｜当日自动NEW 0 / UPDATE 0｜原期漏报补录NEW 1｜部分覆盖",
+    "label": "周四07:00封版前滚动监测｜截至02:21｜当日自动NEW 0 / UPDATE 0｜原期漏报补录NEW 1｜部分覆盖",
     "count": 0,
     "total": 3,
     "hot_count": 3,
@@ -18,8 +18,8 @@
     "flu_original_source_provinces_checked": 0,
     "flu_grid_total": 155,
     "flu_grid_remaining_original_source": 155,
-    "last_scan_time": "2026-12-03 01:26",
-    "round_new_count": 1,
+    "last_scan_time": "2026-12-03 02:21",
+    "round_new_count": 0,
     "round_update_count": 0,
     "late_addition_count": 1,
     "competitor_checked": 18,
@@ -27,7 +27,8 @@
     "health_sources_checked": 6,
     "health_sources_total": 6,
     "hot_platform_checked": 1,
-    "hot_platform_total": 10
+    "hot_platform_total": 10,
+    "pending_count": 4
   },
   {
     "date": "2026-12-02",
