@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-02",
-    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至16:05｜当日自动NEW 1 / UPDATE 0｜本轮NEW 0 / UPDATE 0｜部分覆盖",
+    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至17:03｜当日自动NEW 1 / UPDATE 0｜本轮NEW 0 / UPDATE 1｜部分覆盖",
     "count": 1,
     "total": 1,
     "hot_count": 0,
@@ -17,9 +17,9 @@
     "flu_original_source_provinces_checked": 2,
     "flu_grid_total": 155,
     "flu_grid_remaining_original_source": 153,
-    "last_scan_time": "2026-12-02 16:05",
+    "last_scan_time": "2026-12-02 17:03",
     "round_new_count": 0,
-    "round_update_count": 0,
+    "round_update_count": 1,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
@@ -107,18 +107,18 @@
   },
   {
     "date": "2026-11-26",
-    "label": "周四归档修正｜有效情报12条（NEW 11 / UPDATE 1）｜12月1日漏报补录内蒙古免费流感接种政策并更新刚果（金）埃博拉同一事件｜原事件日期保持11月26日｜12月2日13:09 UPDATE：澳门12月1日新增学校流感样群集通报",
-    "count": 12,
-    "total": 12,
+    "label": "周四归档修正｜有效情报13条（NEW 12 / UPDATE 1）｜12月1日补录内蒙古免费流感接种政策并更新埃博拉事件｜12月2日17:03 WHO原站迟到UPDATE回写同一事件",
+    "count": 13,
+    "total": 13,
     "hot_count": 0,
-    "new_count": 11,
+    "new_count": 12,
     "update_count": 1,
     "file": "archive/2026-11-26.html",
     "coverage": "partial",
     "late_addition": true,
-    "last_scan_time": "2026-12-02 13:09",
+    "last_scan_time": "2026-12-02 17:03",
     "round_new_count": 0,
-    "round_update_count": 2
+    "round_update_count": 3
   },
   {
     "date": "2026-11-25",
