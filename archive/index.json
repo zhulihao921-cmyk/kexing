@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-02",
-    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至13:09｜当日自动NEW 1 / UPDATE 0｜原期迟到UPDATE 2｜部分覆盖",
+    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至13:33｜当日自动NEW 1 / UPDATE 0｜原期迟到UPDATE 2｜本轮NEW 0 / UPDATE 0｜部分覆盖",
     "count": 1,
     "total": 1,
     "hot_count": 0,
@@ -17,9 +17,9 @@
     "flu_original_source_provinces_checked": 2,
     "flu_grid_total": 155,
     "flu_grid_remaining_original_source": 153,
-    "last_scan_time": "2026-12-02 13:09",
+    "last_scan_time": "2026-12-02 13:33",
     "round_new_count": 0,
-    "round_update_count": 2,
+    "round_update_count": 0,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
