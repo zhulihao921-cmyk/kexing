@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-02",
-    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至21:05｜当日自动NEW 3 / UPDATE 0｜原期迟到NEW 6 / UPDATE 3｜部分覆盖",
+    "label": "周三滚动监测归档｜当日07:00正式封版缺失｜截至22:16｜当日自动NEW 3 / UPDATE 0｜原期迟到NEW 6 / UPDATE 3｜部分覆盖",
     "count": 3,
     "total": 3,
-    "hot_count": 0,
+    "hot_count": 3,
     "new_count": 3,
     "update_count": 0,
     "file": "archive/2026-12-02.html",
@@ -17,8 +17,8 @@
     "flu_original_source_provinces_checked": 2,
     "flu_grid_total": 155,
     "flu_grid_remaining_original_source": 153,
-    "last_scan_time": "2026-12-02 21:05",
-    "round_new_count": 4,
+    "last_scan_time": "2026-12-02 22:16",
+    "round_new_count": 0,
     "round_update_count": 0,
     "competitor_checked": 18,
     "competitor_total": 18,
