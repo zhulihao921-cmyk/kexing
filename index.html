@@ -45,8 +45,9 @@
         margin: 0;
         background: var(--bg);
         color: var(--ink);
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
-          "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Microsoft YaHei", sans-serif;
         line-height: 1.65;
       }
       .hero {
@@ -1005,30 +1006,36 @@
     <div class="layout">
       <aside class="side">
         <h4>情报工作台</h4>
-        <button class="active" onclick="showAll(this);jump('overview',this)">
+        <button
+          class="active"
+          onclick="
+            showAll(this);
+            jump('overview', this);
+          "
+        >
           ⌂ 工作台 <span class="num" id="workbenchCount">35</span></button
-        ><button onclick="jump('rolling',this)">↻ 今日滚动新闻</button
-        ><button onclick="jump('flu-market',this)">
+        ><button onclick="jump('rolling', this)">↻ 今日滚动新闻</button
+        ><button onclick="jump('flu-market', this)">
           ◉ 流感批签发 <span class="num">历史保留</span></button
-        ><button onclick="jump('archive',this)">
+        ><button onclick="jump('archive', this)">
           ▣ 日期归档 <span class="num" id="archiveN">48</span></button
         ><button onclick="watchOnly(this)">
           ☆ 盯防清单 <span class="num" id="watchN">0</span>
         </button>
         <h4>新闻类型</h4>
-        <button onclick="cat('flu',this)">
+        <button onclick="cat('flu', this)">
           ◉ 流感专题 <span class="num" id="countTopicFlu">0</span></button
-        ><button onclick="byType('行业动态',this)">
+        ><button onclick="byType('行业动态', this)">
           ▤ 行业动态 <span class="num" id="countTopicIndustry">0</span></button
-        ><button onclick="byType('竞品动态',this)">
+        ><button onclick="byType('竞品动态', this)">
           ◆ 竞品动态
           <span class="num" id="countTopicCompetitor">0</span></button
-        ><button onclick="jump('hot-snapshot',this)">
+        ><button onclick="jump('hot-snapshot', this)">
           ↗ 热点新闻 <span class="num" id="countTopicHot">0</span></button
-        ><button onclick="byType('全球疫情雷达',this)">
+        ><button onclick="byType('全球疫情雷达', this)">
           ◎ 全球疫情雷达
           <span class="num" id="countTopicGlobal">0</span></button
-        ><button onclick="byType('其他重点产品专题',this)">
+        ><button onclick="byType('其他重点产品专题', this)">
           ◈ 其他重点产品 <span class="num" id="countTopicOther">0</span>
         </button>
       </aside>
@@ -1509,15 +1516,26 @@
               <span class="module-kicker">05 / LIVE FEED</span>
               <h2>今日滚动新闻</h2>
               <p>
-                2026年12月11日｜07:00前采集中｜新周期部分覆盖20/155格（4/31省）｜有效卡85（NEW
-                73 / UPDATE 12）＋热榜3｜本轮自动NEW 2 / UPDATE 1
+                2026年12月11日｜07:00前采集中｜新周期部分覆盖40/155格（8/31省）｜有效卡87（NEW
+                75 / UPDATE 12）＋热榜3｜本轮自动NEW 2 / UPDATE 0
               </p>
             </div>
-            <span class="tag"
-              >最近采集 00:07｜最近成功主分支发布 00:07</span
-            >
+            <span class="tag">最近采集 01:07｜最近成功主分支发布待核验</span>
           </summary>
           <div class="timeline">
+            <div class="node">
+              <time
+                >2026-12-11
+                01:07（北京时间）｜07:00前采集｜新周期部分覆盖40/155格｜自动NEW
+                2 / UPDATE 0</time
+              >
+              <b
+                >印度特伦甘纳邦立百病毒疫情上板；补录辽宁药监成大、艾美疫苗跨省配送备案</b
+              >
+              <p>
+                从00:07锚点续扫并回看过去至少24小时。台湾疾管署12月10日通函及印度官方广播确认，特伦甘纳邦累计6例立百病毒确诊、5例死亡；当地12月10日称未出现新增阳性，125份样本中119份阴性。辽宁药监12月9日公告成大（本溪）、辽宁成大及艾美诚信的跨省疫苗委托配送与仓储安排，按原事件日期漏报补录；备案不等于实际发货、采购中标或销售。新周期已补查内蒙古、辽宁、吉林、黑龙江20格，累计40/155格、8/31省，其余115格待续扫。18家竞企完成逐企检索入口，但官网、公众号、交易所与监管多源完整审计仍未完成；健康中国六源已查，10个平台原生热榜均未取得完整可审计榜单。
+              </p>
+            </div>
             <div class="node">
               <time
                 >2026-12-11
@@ -4359,6 +4377,44 @@
           ],
           status: "NEW",
           importance: "高",
+        },
+        {
+          id: "india-telangana-nipah-outbreak-20261210",
+          date: "2026-12-10",
+          title: "印度特伦甘纳邦立百病毒疫情：累计6例确诊、5例死亡",
+          summary:
+            "台湾地区疾管署12月10日致医界通函援引特伦甘纳邦卫生主管机关12月9日数据：当地累计6例立百病毒确诊，其中5例死亡、1例治疗中；当时64人完成检测、58人阴性，692人居家或医院隔离。印度政府广播及12月10日邦政府更新进一步确认累计6例阳性、5例死亡，125份样本中119份阴性，未报告新增阳性。WHO尚未发布本次疫情风险评估。",
+          action:
+            "列入国际突发传染病与合作国周边风险监测，持续跟踪WHO风险评估、病例外溢和旅行建议。对外不把印度地方疫情写成中国或台湾地区已有输入病例，也不由高病死比例外推一般人群风险。",
+          source:
+            "台湾地区卫生福利部疾病管制署｜2026-12-10；印度政府广播Akashvani｜2026-12-10",
+          links: [
+            "https://www.cdc.gov.tw/Category/ListContent/hNiSMeEgeNrN4_sDaRIO1w?uaid=aWY-K0oqLwVAmKt5BxtNDg",
+            "https://newsonair.gov.in/telangana-reports-five-nipah-related-deaths-and-one-confirmed-case/",
+          ],
+          topic: "国际疫情",
+          cats: ["policy", "international"],
+          tags: ["印度", "特伦甘纳邦", "立百病毒", "6例确诊", "5例死亡"],
+          status: "NEW",
+          importance: "高",
+        },
+        {
+          id: "liaoning-vaccine-logistics-filing-20261209",
+          date: "2026-12-09",
+          title: "辽宁药监公示成大生物、艾美诚信疫苗跨省配送与仓储安排",
+          summary:
+            "辽宁省药监局12月9日公告疫苗生产企业委托配送与仓储情况：成大生物（本溪）的人二倍体细胞狂犬病疫苗、流感病毒裂解疫苗委托云南省疾控技术开发服务中心承担2027年云南配送与仓储；辽宁成大的Vero细胞狂犬病和乙脑疫苗覆盖云南、重庆、陕西、江苏、海南等配送安排；艾美诚信汉逊酵母重组乙肝疫苗通过多家物流企业覆盖多个省区。该公告为监管备案，不等于实际发货、采购中标或销售形成。",
+          action:
+            "更新成大与艾美的跨省供应网络地图，重点跟踪2027年合同生效后的实际招采、到货、冷链覆盖和终端动销；同时关注成大（本溪）流感裂解疫苗在云南的实际供应节点。",
+          source: "辽宁省药品监督管理局｜2026-12-09",
+          links: [
+            "https://ypjg.ln.gov.cn/ypjg/zwfw/ggtg/yp/2026120911073894776/index.shtml",
+          ],
+          topic: "竞品动态",
+          cats: ["competitor", "flu", "industry"],
+          tags: ["辽宁成大", "成大本溪", "艾美诚信", "疫苗配送", "委托仓储"],
+          status: "NEW",
+          importance: "中",
         },
         {
           id: "vaccine-prescription-national-20261117",
