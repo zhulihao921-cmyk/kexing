@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜18:07 WHO第607期同事件UPDATE｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 1",
+    "label": "周五07:00部分覆盖封版后滚动｜19:07 UKHSA第49周同事件UPDATE｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 1",
     "count": 0,
     "total": 0,
     "hot_count": 0,
@@ -16,7 +16,7 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-11 18:07",
+    "last_scan_time": "2026-12-11 19:07",
     "round_new_count": 0,
     "round_update_count": 1
   },
@@ -244,12 +244,12 @@
   },
   {
     "date": "2026-11-30",
-    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡23（NEW 20 / UPDATE 3）｜11月30日滚动新增累计自动NEW 13 / UPDATE 3｜12月1日15:53漏报补录康希诺肿瘤疫苗协同创新活动｜部分覆盖｜Pages在线待核验｜12月2日13:09 UPDATE：刘国中调研北京艾滋病防治工作",
+    "label": "周一滚动监测版｜当日封版缺失｜页面有效卡23（NEW 19 / UPDATE 4）｜12月11日19:07漏报补录UKHSA第49周UPDATE｜部分覆盖",
     "count": 23,
     "total": 23,
     "hot_count": 0,
-    "new_count": 20,
-    "update_count": 3,
+    "new_count": 19,
+    "update_count": 4,
     "file": "archive/2026-11-30.html",
     "coverage": "partial",
     "seal_missing": true,
@@ -260,9 +260,9 @@
     "flu_provinces_checked": 31,
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
-    "last_scan_time": "2026-12-02 13:09",
+    "last_scan_time": "2026-12-11 19:07",
     "round_new_count": 0,
-    "round_update_count": 2,
+    "round_update_count": 1,
     "late_addition": true
   },
   {
