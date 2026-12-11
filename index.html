@@ -1377,7 +1377,7 @@
               <h2>有效情报卡片</h2>
             </div>
           </div>
-          <p>有效情报卡片89条；热榜重点议题2条；待核线索不冒充新增。</p>
+          <p>有效情报卡片90条；热榜重点议题2条；待核线索不冒充新增。</p>
           <div class="filters">
             <input id="q" oninput="filter()" placeholder="关键词搜索" /><input
               id="dateFilter"
@@ -1505,13 +1505,23 @@
               <span class="module-kicker">05 / LIVE FEED</span>
               <h2>今日滚动新闻</h2>
               <p>
-                2026年12月11日｜07:00部分覆盖封版｜155/155格均有状态记录、69格原站核验有缺口｜有效卡89（NEW
-                77 / UPDATE 12）＋热榜2｜本轮自动NEW 0 / UPDATE 1
+                2026年12月11日｜07:00部分覆盖封版后滚动｜155/155格均有状态记录、69格原站核验有缺口｜有效卡90（NEW
+                78 / UPDATE 12）＋热榜2｜本轮自动NEW 1 / UPDATE 0
               </p>
             </div>
-            <span class="tag">最近采集 07:07｜最近成功发布 06:07</span>
+            <span class="tag">最近采集 11:07｜最近成功发布 07:07</span>
           </summary>
           <div class="timeline">
+            <div class="node">
+              <time
+                >2026-12-11
+                11:07（北京时间）｜封版后增量与过去24小时迟到回扫｜自动NEW 1 / UPDATE 0</time
+              >
+              <b>漏报补录广东人感染H9N2禽流感病例；按12月8日原事件日期归档</b>
+              <p>
+                ECDC 12月8日公共卫生事件页援引WHO西太区12月4日周报：广东省报告1例实验室确诊人感染甲型H9N2禽流感病例，患儿11月15日发病、未接受抗病毒治疗后已康复；未报告直接接触活禽，但日常暴露于家禽饲养环境，密切接触者未发现新增病例。ECDC评估欧盟/欧洲经济区普通人群相关风险很低。本轮首次自动检出，因已晚于12月8日原窗口07:00，记漏报补录NEW并回写原期；不外推中国总体风险、持续人传或疫苗需求。155格仍为完整留痕、69格原站核验缺口，乌兹别克斯坦流脑事件因公开数字口径不一致保留待核。
+              </p>
+            </div>
             <div class="node">
               <time
                 >2026-12-11
@@ -2311,6 +2321,25 @@
     </div>
     <script>
       const news = [
+        {
+          id: "ecdc-guangdong-h9n2-child-20261208",
+          date: "2026-12-08",
+          title: "ECDC通报广东新增1例人感染H9N2禽流感病例，患儿已康复",
+          summary:
+            "ECDC 12月8日公共卫生事件页援引WHO西太平洋区域12月4日周报：广东省报告1例实验室确诊人感染甲型H9N2禽流感病例。患儿11月15日发病，未接受抗病毒治疗后已康复；未报告直接接触活禽，但日常暴露于家禽饲养环境，密切接触者未发现新增病例。ECDC评估欧盟/欧洲经济区普通人群相关风险很低。",
+          action:
+            "纳入广东及国际人畜共患流感监测，关注WHO/中国疾控后续病例、暴露来源和是否出现聚集；对外必须保留单病例、已康复及无密接新增的限定，不据此推断持续人传、中国总体风险或流感疫苗产品需求。",
+          source:
+            "欧洲疾病预防控制中心（ECDC）｜2026-12-08；援引WHO西太区2026-12-04周报",
+          links: [
+            "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-08",
+          ],
+          topic: "全球疫情雷达",
+          cats: ["global", "flu", "industry"],
+          tags: ["广东", "H9N2", "禽流感", "人感染", "ECDC", "WHO", "漏报补录"],
+          status: "NEW",
+          importance: "高",
+        },
         {
           id: "jiangxi-shangyou-flu-vaccination-progress-20261207",
           date: "2026-12-07",
@@ -4880,6 +4909,72 @@
         })
         .join("");
       const embeddedArchive = [
+        {
+          date: "2026-12-11",
+          label:
+            "周五07:00部分覆盖封版后滚动｜11:07迟到回扫｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜原期漏报NEW 1",
+          count: 0,
+          total: 0,
+          hot_count: 0,
+          new_count: 0,
+          update_count: 0,
+          file: "archive/2026-12-11.html",
+          coverage: "complete_with_failures",
+          seal_missing: false,
+          pre_seal: false,
+          flu_grid_checked: 155,
+          flu_provinces_checked: 31,
+          flu_grid_total: 155,
+          flu_grid_remaining: 0,
+          flu_original_source_status: "partial",
+          last_scan_time: "2026-12-11 11:07",
+          round_new_count: 1,
+          round_update_count: 0,
+        },
+        {
+          date: "2026-12-10",
+          label:
+            "周四当日07:00封版缺失｜12月11日01:07补录｜当日有效卡4（NEW 4 / UPDATE 0）",
+          count: 4,
+          total: 4,
+          hot_count: 0,
+          new_count: 4,
+          update_count: 0,
+          file: "archive/2026-12-10.html",
+          coverage: "partial",
+          seal_missing: true,
+          last_scan_time: "2026-12-11 01:07",
+        },
+        {
+          date: "2026-12-09",
+          label:
+            "周三当日07:00封版缺失｜12月11日05:07迟到补录与统计更正｜有效卡4（NEW 3 / UPDATE 1）",
+          count: 4,
+          total: 4,
+          hot_count: 0,
+          new_count: 3,
+          update_count: 1,
+          file: "archive/2026-12-09.html",
+          coverage: "partial",
+          seal_missing: true,
+          late_addition: true,
+          last_scan_time: "2026-12-11 05:07",
+        },
+        {
+          date: "2026-12-08",
+          label:
+            "周二当日07:00封版缺失｜12月11日11:07漏报补录广东H9N2病例｜有效卡4（NEW 4 / UPDATE 0）",
+          count: 4,
+          total: 4,
+          hot_count: 0,
+          new_count: 4,
+          update_count: 0,
+          file: "archive/2026-12-08.html",
+          coverage: "partial",
+          seal_missing: true,
+          late_addition: true,
+          last_scan_time: "2026-12-11 11:07",
+        },
         {
           date: "2026-12-05",
           label:
