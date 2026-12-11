@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜13:07增量与原站缺口补查｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 0",
+    "label": "周五07:00部分覆盖封版后滚动｜17:07增量与固定回归复查｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 0",
     "count": 0,
     "total": 0,
     "hot_count": 0,
@@ -16,7 +16,7 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-11 13:07",
+    "last_scan_time": "2026-12-11 17:07",
     "round_new_count": 0,
     "round_update_count": 0
   },
