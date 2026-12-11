@@ -1377,7 +1377,7 @@
               <h2>有效情报卡片</h2>
             </div>
           </div>
-          <p>有效情报卡片90条；热榜重点议题2条；待核线索不冒充新增。</p>
+          <p>有效情报卡片91条；热榜重点议题2条；待核线索不冒充新增。</p>
           <div class="filters">
             <input id="q" oninput="filter()" placeholder="关键词搜索" /><input
               id="dateFilter"
@@ -1505,13 +1505,20 @@
               <span class="module-kicker">05 / LIVE FEED</span>
               <h2>今日滚动新闻</h2>
               <p>
-                2026年12月11日｜07:00部分覆盖封版后滚动｜155/155格均有状态记录、69格原站核验有缺口｜有效卡90（NEW
-                78 / UPDATE 12）＋热榜2｜本轮自动NEW 1 / UPDATE 0
+                2026年12月11日｜07:00部分覆盖封版后滚动｜155/155格均有状态记录、69格原站核验有缺口｜有效卡91（NEW
+                79 / UPDATE 12）＋热榜2｜本轮自动NEW 1 / UPDATE 0
               </p>
             </div>
-            <span class="tag">最近采集 11:07｜最近成功发布 07:07</span>
+            <span class="tag">最近采集 12:07｜最近成功发布 11:07</span>
           </summary>
           <div class="timeline">
+            <div class="node">
+              <time>2026-12-11 12:07（北京时间）｜增量与固定回归补查｜自动NEW 1 / UPDATE 0</time>
+              <b>漏报补录河南、浙江两例人感染H9N2禽流感病例；全国同类合并展示</b>
+              <p>
+                ECDC及WHO西太区原站显示：河南一名儿童10月24日发病，WHO于11月20日周报公开；浙江一名儿童11月3日发病，WHO于11月27日周报公开。两名患儿均有活禽市场暴露，环境样本检出A(H9)，接受奥司他韦后康复，密切接触者未发现新增病例。两条在用户补充前的候选日志和公开卡片中均无记录，明确记为自动监测漏检；按ECDC 12月3日最新原期归档合并为一张卡，不与12月8日广东病例误写成同一聚集事件，也不推断持续人传或中国总体风险。
+              </p>
+            </div>
             <div class="node">
               <time
                 >2026-12-11
@@ -2337,6 +2344,27 @@
           topic: "全球疫情雷达",
           cats: ["global", "flu", "industry"],
           tags: ["广东", "H9N2", "禽流感", "人感染", "ECDC", "WHO", "漏报补录"],
+          status: "NEW",
+          importance: "高",
+        },
+        {
+          id: "ecdc-henan-zhejiang-h9n2-20261203",
+          date: "2026-12-03",
+          title: "WHO/ECDC连续通报河南、浙江两例人感染H9N2病例，患儿均已康复",
+          summary:
+            "ECDC与WHO西太区原站显示：河南一名儿童10月24日发病，WHO于11月20日周报公开；浙江一名儿童11月3日发病，WHO于11月27日周报公开。两名患儿均有活禽市场暴露，相关市场环境样本检出A(H9)，接受奥司他韦治疗后康复，密切接触者未发现新增病例。ECDC评估欧盟/欧洲经济区普通公众相关风险很低。两例为不同地区、不同报告周的散发病例，不是同一聚集事件。",
+          action:
+            "与12月8日广东病例共同纳入人畜共患流感监测，跟踪WHO/中国疾控后续病例和暴露来源；传播中必须保留散发、已康复、无密接新增等限定，不据此推断持续人传、中国总体风险或季节性流感疫苗需求。",
+          source:
+            "ECDC｜2026-12-01、2026-12-03；援引WHO西太区2026-11-20、2026-11-27周报",
+          links: [
+            "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-01",
+            "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-03",
+            "https://www.who.int/westernpacific/publications/m/item/avian-influenza-weekly-update---1072--27-november-2026",
+          ],
+          topic: "全球疫情雷达",
+          cats: ["global", "flu", "industry"],
+          tags: ["河南", "浙江", "H9N2", "禽流感", "人感染", "ECDC", "WHO", "漏报补录"],
           status: "NEW",
           importance: "高",
         },
@@ -4912,7 +4940,7 @@
         {
           date: "2026-12-11",
           label:
-            "周五07:00部分覆盖封版后滚动｜11:07迟到回扫｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜原期漏报NEW 1",
+            "周五07:00部分覆盖封版后滚动｜12:07固定回归补查｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜原期漏报NEW 1",
           count: 0,
           total: 0,
           hot_count: 0,
@@ -4927,7 +4955,7 @@
           flu_grid_total: 155,
           flu_grid_remaining: 0,
           flu_original_source_status: "partial",
-          last_scan_time: "2026-12-11 11:07",
+          last_scan_time: "2026-12-11 12:07",
           round_new_count: 1,
           round_update_count: 0,
         },
@@ -5042,11 +5070,11 @@
         {
           date: "2026-12-03",
           label:
-            "周四07:00正式封版缺失｜截至12月4日19:30迟到回扫｜当日自动NEW 9 / UPDATE 1｜原期漏报补录NEW 16 / UPDATE 3",
-          count: 10,
-          total: 12,
+            "周四07:00正式封版缺失｜截至12月11日12:07迟到回扫｜当日自动NEW 10 / UPDATE 1｜原期漏报补录NEW 17 / UPDATE 3",
+          count: 11,
+          total: 13,
           hot_count: 2,
-          new_count: 9,
+          new_count: 10,
           update_count: 1,
           file: "archive/2026-12-03.html",
           coverage: "complete_with_failures",
@@ -5059,10 +5087,10 @@
           flu_original_source_provinces_checked: 31,
           flu_grid_total: 155,
           flu_grid_remaining_original_source: 0,
-          last_scan_time: "2026-12-04 19:30",
-          round_new_count: 0,
-          round_update_count: 1,
-          late_addition_count: 19,
+          last_scan_time: "2026-12-11 12:07",
+          round_new_count: 1,
+          round_update_count: 0,
+          late_addition_count: 20,
           competitor_checked: 18,
           competitor_total: 18,
           health_sources_checked: 6,
