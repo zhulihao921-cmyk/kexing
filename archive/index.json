@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜19:07 UKHSA第49周同事件UPDATE｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 1",
+    "label": "周五07:00部分覆盖封版后滚动｜20:07复查无新阶段｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 0",
     "count": 0,
     "total": 0,
     "hot_count": 0,
@@ -16,9 +16,9 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-11 19:07",
+    "last_scan_time": "2026-12-11 20:07",
     "round_new_count": 0,
-    "round_update_count": 1
+    "round_update_count": 0
   },
   {
     "date": "2026-12-10",
