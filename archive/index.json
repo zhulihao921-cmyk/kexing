@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版｜07:07增量与迟到回扫｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜原期UPDATE 1",
+    "label": "周五07:00部分覆盖封版后滚动｜11:07迟到回扫｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜原期漏报NEW 1",
     "count": 0,
     "total": 0,
     "hot_count": 0,
@@ -16,9 +16,9 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-11 07:07",
-    "round_new_count": 0,
-    "round_update_count": 1
+    "last_scan_time": "2026-12-11 11:07",
+    "round_new_count": 1,
+    "round_update_count": 0
   },
   {
     "date": "2026-12-10",
@@ -62,17 +62,17 @@
   },
   {
     "date": "2026-12-08",
-    "label": "周二当日07:00封版缺失｜12月10日23:07漏报补录｜有效卡3（NEW 3 / UPDATE 0）",
-    "count": 3,
-    "total": 3,
+    "label": "周二当日07:00封版缺失｜12月11日11:07漏报补录广东H9N2病例｜有效卡4（NEW 4 / UPDATE 0）",
+    "count": 4,
+    "total": 4,
     "hot_count": 0,
-    "new_count": 3,
+    "new_count": 4,
     "update_count": 0,
     "file": "archive/2026-12-08.html",
     "coverage": "partial",
     "seal_missing": true,
     "late_addition": true,
-    "last_scan_time": "2026-12-10 23:07"
+    "last_scan_time": "2026-12-11 11:07"
   },
   {
     "date": "2026-12-07",
