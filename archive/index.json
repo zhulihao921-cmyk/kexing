@@ -1,11 +1,11 @@
 [
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜20:07复查无新阶段｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 0 / UPDATE 0｜本轮0 / 0",
-    "count": 0,
-    "total": 0,
+    "label": "周五07:00部分覆盖封版后滚动｜23:07新增贵州流感政策与康希诺募投延期｜155/155格状态留痕、69格原站核验有缺口｜当日NEW 2 / UPDATE 0｜本轮2 / 0",
+    "count": 2,
+    "total": 2,
     "hot_count": 0,
-    "new_count": 0,
+    "new_count": 2,
     "update_count": 0,
     "file": "archive/2026-12-11.html",
     "coverage": "complete_with_failures",
@@ -16,8 +16,8 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-11 20:07",
-    "round_new_count": 0,
+    "last_scan_time": "2026-12-11 23:07",
+    "round_new_count": 2,
     "round_update_count": 0
   },
   {
