@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-12",
-    "label": "周六07:00前采集｜部分覆盖14/31省、70/155格｜当日NEW 0 / UPDATE 0｜本轮漏报补录3 / 0",
+    "label": "周六当日封版缺失｜部分覆盖19/31省、95/155格｜当日NEW 0 / UPDATE 0｜累计漏报补录4 / 0",
     "count": 0,
     "total": 0,
     "hot_count": 3,
@@ -9,25 +9,25 @@
     "update_count": 0,
     "file": "archive/2026-12-12.html",
     "coverage": "partial",
-    "seal_missing": false,
-    "pre_seal": true,
-    "flu_grid_checked": 70,
-    "flu_provinces_checked": 14,
+    "seal_missing": true,
+    "pre_seal": false,
+    "flu_grid_checked": 95,
+    "flu_provinces_checked": 19,
     "flu_grid_total": 155,
-    "flu_grid_remaining": 85,
+    "flu_grid_remaining": 60,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-12 05:07",
+    "last_scan_time": "2026-12-12 13:07",
     "round_new_count": 1,
     "round_update_count": 0,
-    "late_addition_count": 3
+    "late_addition_count": 4
   },
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜12月12日05:07补录青岛流感活动持续上升｜当日NEW 4 / UPDATE 0",
-    "count": 4,
-    "total": 4,
+    "label": "周五07:00部分覆盖封版后滚动｜12月12日13:07补录公共卫生发展大会｜当日NEW 5 / UPDATE 0",
+    "count": 5,
+    "total": 5,
     "hot_count": 0,
-    "new_count": 4,
+    "new_count": 5,
     "update_count": 0,
     "file": "archive/2026-12-11.html",
     "coverage": "complete_with_failures",
@@ -38,10 +38,10 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-12 05:07",
+    "last_scan_time": "2026-12-12 13:07",
     "round_new_count": 1,
     "round_update_count": 0,
-    "late_addition_count": 2
+    "late_addition_count": 3
   },
   {
     "date": "2026-12-10",
