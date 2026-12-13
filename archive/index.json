@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-13",
-    "label": "周日当日07:00封版缺失｜31/31省、155/155格已逐项留痕（原站仍有缺口）｜20:07滚动自动NEW 0 / UPDATE 0｜当日NEW 2 / UPDATE 0",
+    "label": "周日当日07:00封版缺失｜31/31省、155/155格已逐项留痕（原站仍有缺口）｜21:07滚动自动NEW 0 / UPDATE 0｜当日NEW 2 / UPDATE 0",
     "count": 2,
     "total": 2,
     "hot_count": 3,
@@ -16,7 +16,7 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-13 20:07",
+    "last_scan_time": "2026-12-13 21:07",
     "round_new_count": 0,
     "round_update_count": 0,
     "late_addition_count": 4,
