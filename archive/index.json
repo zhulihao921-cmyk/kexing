@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-13",
-    "label": "周日当日封版缺失｜新周期31/31省、155/155格均有状态（原站仍有缺口）｜本轮NEW 0 / UPDATE 0｜迟到补录3",
+    "label": "周日当日封版缺失｜新周期31/31省、155/155格均有状态（原站仍有缺口）｜本轮NEW 1 / UPDATE 1｜迟到补录1",
     "count": 2,
     "total": 2,
-    "hot_count": 6,
+    "hot_count": 3,
     "new_count": 2,
     "update_count": 0,
     "file": "archive/2026-12-13.html",
@@ -16,15 +16,15 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-13 12:07",
-    "round_new_count": 0,
-    "round_update_count": 0,
-    "late_addition_count": 3,
+    "last_scan_time": "2026-12-13 13:08",
+    "round_new_count": 1,
+    "round_update_count": 1,
+    "late_addition_count": 4,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
     "health_sources_total": 6,
-    "hot_platform_checked": 6,
+    "hot_platform_checked": 3,
     "hot_platform_total": 10
   },
   {
@@ -53,11 +53,11 @@
   },
   {
     "date": "2026-12-11",
-    "label": "周五07:00部分覆盖封版后滚动｜12月13日12:07补录竞企治理2条｜当日NEW 6 / UPDATE 1",
-    "count": 7,
-    "total": 7,
+    "label": "周五07:00部分覆盖封版后滚动｜12月13日13:08补录国家疾控局11月法定传染病疫情概况｜当日NEW 7 / UPDATE 1",
+    "count": 8,
+    "total": 8,
     "hot_count": 0,
-    "new_count": 6,
+    "new_count": 7,
     "update_count": 1,
     "file": "archive/2026-12-11.html",
     "coverage": "complete_with_failures",
@@ -68,10 +68,10 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-13 12:07",
-    "round_new_count": 0,
-    "round_update_count": 1,
-    "late_addition_count": 5
+    "last_scan_time": "2026-12-13 13:08",
+    "round_new_count": 1,
+    "round_update_count": 0,
+    "late_addition_count": 6
   },
   {
     "date": "2026-12-10",
@@ -334,14 +334,17 @@
   },
   {
     "date": "2026-11-27",
-    "label": "周五11月27日补录｜有效情报9条（NEW 7 / UPDATE 2）＋热榜0条＝9条｜中国疾控47周/GSK贺舒可获批/沃森mRNA披露/云南EV71背景｜部分覆盖｜11月30日17:49补录WHO/美国CDC麻疹免疫缺口事件",
+    "label": "周五11月27日补录｜有效情报9条（NEW 6 / UPDATE 3）＋热榜0条＝9条｜12月13日13:08更新美国CDC麻疹7828例及统一死亡定义｜部分覆盖",
     "count": 9,
     "total": 9,
     "hot_count": 0,
-    "new_count": 7,
-    "update_count": 2,
+    "new_count": 6,
+    "update_count": 3,
     "file": "archive/2026-11-27.html",
-    "coverage": "partial"
+    "coverage": "partial",
+    "last_scan_time": "2026-12-13 13:08",
+    "round_new_count": 0,
+    "round_update_count": 1
   },
   {
     "date": "2026-11-26",
@@ -746,3 +749,4 @@
     "file": "archive/2026-09-20.html"
   }
 ]
+
