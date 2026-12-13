@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-13",
-    "label": "周日当日封版缺失｜新周期31/31省、155/155格均有状态（原站仍有缺口）｜本轮NEW 1 / UPDATE 1｜迟到补录1",
+    "label": "周日当日封版缺失｜新周期31/31省、155/155格均有状态（原站仍有缺口）｜本轮NEW 0 / UPDATE 0",
     "count": 2,
     "total": 2,
     "hot_count": 3,
@@ -16,15 +16,15 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial",
-    "last_scan_time": "2026-12-13 13:08",
-    "round_new_count": 1,
-    "round_update_count": 1,
+    "last_scan_time": "2026-12-13 19:07",
+    "round_new_count": 0,
+    "round_update_count": 0,
     "late_addition_count": 4,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
     "health_sources_total": 6,
-    "hot_platform_checked": 3,
+    "hot_platform_checked": 4,
     "hot_platform_total": 10
   },
   {
@@ -749,4 +749,3 @@
     "file": "archive/2026-09-20.html"
   }
 ]
-
