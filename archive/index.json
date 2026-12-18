@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-18",
-    "label": "周五07:00封版缺失｜155/155格、31/31省逐格查询（结果质量有缺口）｜19:07本轮漏报补录NEW 1 / UPDATE 1｜累计漏报补录11",
+    "label": "周五07:00封版缺失｜155/155格、31/31省逐格查询（结果质量有缺口）｜23:07本轮自动NEW 0 / UPDATE 1｜累计漏报补录11",
     "count": 2,
     "total": 2,
     "hot_count": 3,
@@ -16,15 +16,15 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "checked_31_of_31_with_quality_gaps",
-    "last_scan_time": "2026-12-18 19:07",
-    "round_new_count": 1,
+    "last_scan_time": "2026-12-18 23:07",
+    "round_new_count": 0,
     "round_update_count": 1,
     "late_addition_count": 11,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
     "health_sources_total": 6,
-    "hot_platform_checked": 0,
+    "hot_platform_checked": 2,
     "hot_platform_total": 10
   },
   {
@@ -63,7 +63,7 @@
   },
   {
     "date": "2026-12-15",
-    "label": "当日封版缺失｜截至12月18日19:07漏报补录2｜自动NEW 2 / UPDATE 0",
+    "label": "当日封版缺失｜截至12月18日23:07漏报补录2｜自动NEW 2 / UPDATE 1",
     "count": 2,
     "total": 2,
     "hot_count": 0,
@@ -73,8 +73,10 @@
     "coverage": "missing",
     "seal_missing": true,
     "pre_seal": false,
-    "last_scan_time": "2026-12-18 19:07",
-    "late_addition_count": 2
+    "last_scan_time": "2026-12-18 23:07",
+    "late_addition_count": 2,
+    "round_new_count": 0,
+    "round_update_count": 1
   },
   {
     "date": "2026-12-14",
