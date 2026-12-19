@@ -5309,13 +5309,21 @@
           read = state.read.includes(n.id),
           watch = state.watch.includes(n.id),
           links = n.links || [n.url],
-          linkHtml = links
+          normalizedLinks = links.map((entry, i) => {
+            const url = typeof entry === "string" ? entry : entry.url;
+            const label =
+              typeof entry === "object" && entry.label
+                ? entry.label
+                : `完整裸链接${links.length > 1 ? i + 1 : ""}`;
+            return { url, label };
+          }),
+          linkHtml = normalizedLinks
             .map(
-              (u, i) =>
-                `<b>完整裸链接${links.length > 1 ? i + 1 : ""}：</b><a class="url" href="${u}" target="_blank" rel="noopener">${u}</a>${i < links.length - 1 ? "<br>" : ""}`,
+              (entry, i) =>
+                `<b>${entry.label}：</b><a class="url" href="${entry.url}" target="_blank" rel="noopener">${entry.url}</a>${i < normalizedLinks.length - 1 ? "<br>" : ""}`,
             )
             .join("");
-        return `<article id="news-${n.id}" class="card ${hi} ${read ? "read" : ""} ${watch ? "watch" : ""}" data-id="${n.id}" data-cats="${n.cats.join(" ")}" data-topic="${n.topic}" data-tags="${esc(n.tags.join(" "))}" data-imp="${n.importance}" data-text="${esc((n.title + n.summary + n.action + n.source + n.tags.join(" ")).toLowerCase())}"><div class="priority">${hi === "high" ? "🔴 重点" : hi === "mid" ? "🟠 关注" : "⚪ 常规"}</div><div class="tags"><span class="tag">${n.date}</span>${n.status === "MANUAL" ? "" : `<span class="tag">${n.status}</span>`}<span class="tag">${n.importance}</span><span class="tag">${n.topic}</span>${n.tags.map((x) => `<span class="tag">${x}</span>`).join("")}</div><h3>${news.indexOf(n) + 1}. ${n.title}</h3><p><span class="label">事实摘要：</span>${n.summary}</p><p><span class="label">品牌部关注/行动建议：</span>${n.action}</p><div class="source"><b>来源：</b>${n.source}<br>${linkHtml}</div><div class="btns"><button class="mini" onclick="toggleRead('${n.id}')">${read ? "标为未读" : "标为已阅"}</button><button class="mini" onclick="toggleWatch('${n.id}')">${watch ? "移出盯防" : "加入盯防"}</button><button class="mini" onclick='copyText(${JSON.stringify(links.join("\n"))})'>复制完整链接</button><button class="mini" onclick="window.open('${links[0]}','_blank')">打开来源</button></div></article>`;
+        return `<article id="news-${n.id}" class="card ${hi} ${read ? "read" : ""} ${watch ? "watch" : ""}" data-id="${n.id}" data-cats="${n.cats.join(" ")}" data-topic="${n.topic}" data-tags="${esc(n.tags.join(" "))}" data-imp="${n.importance}" data-text="${esc((n.title + n.summary + n.action + n.source + n.tags.join(" ")).toLowerCase())}"><div class="priority">${hi === "high" ? "🔴 重点" : hi === "mid" ? "🟠 关注" : "⚪ 常规"}</div><div class="tags"><span class="tag">${n.date}</span>${n.status === "MANUAL" ? "" : `<span class="tag">${n.status}</span>`}<span class="tag">${n.importance}</span><span class="tag">${n.topic}</span>${n.tags.map((x) => `<span class="tag">${x}</span>`).join("")}</div><h3>${news.indexOf(n) + 1}. ${n.title}</h3><p><span class="label">事实摘要：</span>${n.summary}</p><p><span class="label">品牌部关注/行动建议：</span>${n.action}</p><div class="source"><b>来源：</b>${n.source}<br>${linkHtml}</div><div class="btns"><button class="mini" onclick="toggleRead('${n.id}')">${read ? "标为未读" : "标为已阅"}</button><button class="mini" onclick="toggleWatch('${n.id}')">${watch ? "移出盯防" : "加入盯防"}</button><button class="mini" onclick='copyText(${JSON.stringify(normalizedLinks.map((x) => x.url).join("\n"))})'>复制完整链接</button><button class="mini" onclick="window.open('${normalizedLinks[0].url}','_blank')">打开来源</button></div></article>`;
       }
       function updateTopicCounts() {
         const counts = {
