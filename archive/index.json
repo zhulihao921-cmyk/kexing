@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-19",
-    "label": "周六07:00部分覆盖封版＋13:07小时滚动｜日周期155/155格已有状态，本轮未重跑全部格｜本轮NEW 0 / UPDATE 1｜新华社原文补足乌鲁木齐MERS核验",
+    "label": "周六07:00部分覆盖封版＋14:07小时滚动｜日周期155/155格已有状态，本轮未重跑全部格｜本轮NEW 0 / UPDATE 0｜已执行范围无新可核实卡",
     "count": 1,
     "total": 1,
     "hot_count": 3,
@@ -16,9 +16,9 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "checked_31_of_31_with_quality_gaps",
-    "last_scan_time": "2026-12-19 13:07",
+    "last_scan_time": "2026-12-19 14:07",
     "round_new_count": 0,
-    "round_update_count": 1,
+    "round_update_count": 0,
     "late_addition_count": 5,
     "competitor_checked": 18,
     "competitor_total": 18,
