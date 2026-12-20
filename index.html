@@ -1375,7 +1375,7 @@
               <h2>有效情报卡片</h2>
             </div>
           </div>
-          <p>有效情报卡片132条；本轮原生热榜完整可审计3/10；待核线索不冒充新增。</p>
+          <p>有效情报卡片133条；本轮原生热榜完整可审计2/10；待核线索不冒充新增。</p>
           <div class="filters">
             <input id="q" oninput="filter()" placeholder="关键词搜索" /><input
               id="dateFilter"
@@ -1460,9 +1460,9 @@
           <p>独立窗口：2026-12-21 00:07（北京时间）原生入口逐平台复查；按可审计结果形成议题索引</p>
           <div class="notice"><b>原生榜单可审计2/10：</b>微博、今日头条取得当前名次/热度；抖音仅榜名无条目，快手与百度协议错误，知乎登录墙，哔哩哔哩仅框架，小红书仅推荐流且有登录弹窗，腾讯新闻正文空白，澎湃为新闻流但无统一热榜名次/热度。失败项不计“无热点”。</div>
           <div class="hot-grid">
-            <article class="hot-card"><span>微博#26｜246783</span><h3>伤腰特别狠的姿势 很多人每天都在做</h3><p>健康生活方式议题；榜单标题不足以形成医学事实卡。</p><a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜原生榜</a></article>
-            <article class="hot-card"><span>微博#42｜200763</span><h3>把试管婴儿当缺陷非蠢即坏</h3><p>生育健康与公共争议议题；未形成需公开的品牌事实卡。</p><a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜原生榜</a></article>
-            <article class="hot-card"><span>头条#1（列表顺序）｜13476652</span><h3>60人涉宰销病猪被采取强制措施</h3><p>食品安全事件既有UPDATE的热榜共振，本轮不重复建卡。</p><a href="https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc" target="_blank" rel="noopener">今日头条原生榜</a></article>
+            <article class="hot-card" data-verified-today="true"><span>微博#26｜246783</span><h3>伤腰特别狠的姿势 很多人每天都在做</h3><p>健康生活方式议题；榜单标题不足以形成医学事实卡。</p><a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜原生榜</a></article>
+            <article class="hot-card" data-verified-today="true"><span>微博#42｜200763</span><h3>把试管婴儿当缺陷非蠢即坏</h3><p>生育健康与公共争议议题；未形成需公开的品牌事实卡。</p><a href="https://s.weibo.com/top/summary" target="_blank" rel="noopener">微博热搜原生榜</a></article>
+            <article class="hot-card" data-verified-today="true"><span>头条#1（列表顺序）｜13476652</span><h3>60人涉宰销病猪被采取强制措施</h3><p>食品安全事件既有UPDATE的热榜共振，本轮不重复建卡。</p><a href="https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc" target="_blank" rel="noopener">今日头条原生榜</a></article>
           </div>
         </section>
         <details class="module panel foldbox" id="rolling-1127" open>
@@ -5455,7 +5455,7 @@
           if (x.topic === "其他重点产品专题") counts["其他重点产品专题"]++;
         });
         counts["热点新闻"] = document.querySelectorAll(
-          '#hot-snapshot .hotitem[data-verified-today="true"]',
+          '#hot-snapshot .hot-card[data-verified-today="true"], #hot-snapshot .hotitem[data-verified-today="true"]',
         ).length;
         [
           ["流感专题", "countTopicFlu"],
@@ -5526,7 +5526,7 @@
           "/" +
           news.length +
           "条｜热榜另计" +
-          document.querySelectorAll("#hot-snapshot .hotitem").length +
+          document.querySelectorAll("#hot-snapshot .hot-card[data-verified-today='true'], #hot-snapshot .hotitem[data-verified-today='true']").length +
           "条｜NEW " +
           news.filter((n) => n.status === "NEW").length +
           " / UPDATE " +
