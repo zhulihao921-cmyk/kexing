@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-21",
-    "label": "当日07:00封版缺失｜07:07小时滚动＋05:07重大风险滚动＋00:07漏报补录｜31省×5场景155格均有状态、153格已检查、2格原站失败",
+    "label": "当日07:00封版缺失｜12:07小时滚动漏报补录云顶新耀EVM16 FDA IND许可｜31省×5场景155格均有状态、153格已检查、2格原站失败",
     "count": 2,
     "total": 2,
     "hot_count": 3,
@@ -16,10 +16,10 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial_original_source_verification",
-    "last_scan_time": "2026-12-21 07:07",
-    "round_new_count": 0,
+    "last_scan_time": "2026-12-21 12:07",
+    "round_new_count": 1,
     "round_update_count": 0,
-    "late_addition_count": 1,
+    "late_addition_count": 2,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
@@ -86,11 +86,11 @@
   },
   {
     "date": "2026-12-18",
-    "label": "周五07:00封版缺失｜截至12月19日12:07累计漏报补录15｜新增《军队卫生条例》",
-    "count": 7,
-    "total": 7,
+    "label": "周五07:00封版缺失｜截至12月21日12:07补录云顶新耀EVM16 FDA IND许可｜临床试验许可不等同上市批准",
+    "count": 8,
+    "total": 8,
     "hot_count": 3,
-    "new_count": 7,
+    "new_count": 8,
     "update_count": 0,
     "file": "archive/2026-12-18.html",
     "coverage": "complete_with_quality_gaps",
@@ -101,10 +101,10 @@
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "checked_31_of_31_with_quality_gaps",
-    "last_scan_time": "2026-12-20 23:07",
+    "last_scan_time": "2026-12-21 12:07",
     "round_new_count": 1,
     "round_update_count": 0,
-    "late_addition_count": 16,
+    "late_addition_count": 17,
     "competitor_checked": 18,
     "competitor_total": 18,
     "health_sources_checked": 6,
@@ -941,3 +941,4 @@
     "file": "archive/2026-09-20.html"
   }
 ]
+
