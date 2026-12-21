@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-21",
-    "label": "当日07:00封版尚未形成｜06:07小时滚动＋05:07重大风险滚动＋00:07漏报补录｜31省×5场景155格均有状态、18格原站仍失败",
+    "label": "当日07:00封版缺失｜07:07小时滚动＋05:07重大风险滚动＋00:07漏报补录｜31省×5场景155格均有状态、153格已检查、2格原站失败",
     "count": 2,
     "total": 2,
     "hot_count": 3,
@@ -10,13 +10,13 @@
     "file": "archive/2026-12-21.html",
     "coverage": "partial",
     "seal_missing": true,
-    "pre_seal": true,
+    "pre_seal": false,
     "flu_grid_checked": 155,
     "flu_provinces_checked": 31,
     "flu_grid_total": 155,
     "flu_grid_remaining": 0,
     "flu_original_source_status": "partial_original_source_verification",
-    "last_scan_time": "2026-12-21 06:07",
+    "last_scan_time": "2026-12-21 07:07",
     "round_new_count": 0,
     "round_update_count": 0,
     "late_addition_count": 1,
@@ -24,9 +24,9 @@
     "competitor_total": 18,
     "health_sources_checked": 6,
     "health_sources_total": 6,
-    "hot_platform_checked": 2,
+    "hot_platform_checked": 5,
     "hot_platform_total": 10,
-    "flu_original_source_failed_cells": 18
+    "flu_original_source_failed_cells": 2
   },
   {
     "date": "2026-12-20",
